@@ -2,11 +2,11 @@
   "schemaVersion": 2,
   "collection": "Design DNA → DNA Dashboard → Midjourney",
   "webappManifestUrl": "https://woongs2021.github.io/Hermes-project-webapp/data/midjourney-dna-archive.json",
-  "generatedAt": "2026-11-14T06:56:43Z",
+  "generatedAt": "2026-12-01T14:13:38Z",
   "totals": {
-    "resources": 64,
+    "resources": 70,
     "releaseOriginals": 44,
-    "previewOnly": 20
+    "previewOnly": 26
   },
   "items": [
     {
@@ -775,6 +775,78 @@
       "width": 1024,
       "height": 1024,
       "assetHash": "7537ffdebb047fca4a0f116613adfc9c890cb9da3123ebcbe486dffe4b7edacc",
+      "previewContentType": "image/jpeg"
+    },
+    {
+      "sequence": 66,
+      "id": "2026-11-29-midjourney-66-offset-verdigris-forms",
+      "title": "Midjourney 66 — Offset Verdigris Forms",
+      "created": "2026-11-29",
+      "previewUrl": "https://woongs2021.github.io/Hermes-project-webapp/assets/dna-archive/midjourney/2026-11-29/66_offset_verdigris_forms_manual_midjourney.jpg",
+      "downloadUrl": null,
+      "width": 1024,
+      "height": 1024,
+      "assetHash": "dd541df66c281cca9e09f785dfd39b187a5529025194ac4440859ffc6ae19b67",
+      "previewContentType": "image/jpeg"
+    },
+    {
+      "sequence": 67,
+      "id": "2026-11-29-midjourney-67-inked-color-blocks",
+      "title": "Midjourney 67 — Inked Color Blocks",
+      "created": "2026-11-29",
+      "previewUrl": "https://woongs2021.github.io/Hermes-project-webapp/assets/dna-archive/midjourney/2026-11-29/67_inked_color_blocks_manual_midjourney.jpg",
+      "downloadUrl": null,
+      "width": 1024,
+      "height": 1024,
+      "assetHash": "bdac632fb57720a273ac483b0a7a7dad655a82df8784f70ce8edfffb18ccb7af",
+      "previewContentType": "image/jpeg"
+    },
+    {
+      "sequence": 68,
+      "id": "2026-11-29-midjourney-68-monochrome-disc-texture",
+      "title": "Midjourney 68 — Monochrome Disc Texture",
+      "created": "2026-11-29",
+      "previewUrl": "https://woongs2021.github.io/Hermes-project-webapp/assets/dna-archive/midjourney/2026-11-29/68_monochrome_disc_texture_manual_midjourney.jpg",
+      "downloadUrl": null,
+      "width": 1024,
+      "height": 1024,
+      "assetHash": "43f97b825cd19d84a5403f220e2d960a1aa45bd64ffb74774f2336fb376f9b41",
+      "previewContentType": "image/jpeg"
+    },
+    {
+      "sequence": 69,
+      "id": "2026-11-29-midjourney-69-mist-blue-horizon",
+      "title": "Midjourney 69 — Mist Blue Horizon",
+      "created": "2026-11-29",
+      "previewUrl": "https://woongs2021.github.io/Hermes-project-webapp/assets/dna-archive/midjourney/2026-11-29/69_mist_blue_horizon_manual_midjourney.jpg",
+      "downloadUrl": null,
+      "width": 1024,
+      "height": 1024,
+      "assetHash": "62137ac7aa249eed4d38de73950c2f5d0db2bb293f33fd6afb880ca9938df7ac",
+      "previewContentType": "image/jpeg"
+    },
+    {
+      "sequence": 70,
+      "id": "2026-11-29-midjourney-70-verdigris-dune-shadow",
+      "title": "Midjourney 70 — Verdigris Dune Shadow",
+      "created": "2026-11-29",
+      "previewUrl": "https://woongs2021.github.io/Hermes-project-webapp/assets/dna-archive/midjourney/2026-11-29/70_verdigris_dune_shadow_manual_midjourney.jpg",
+      "downloadUrl": null,
+      "width": 1024,
+      "height": 1024,
+      "assetHash": "1fab6cc6b88ed9b53bb99854f687c270cbed328499ade0286ded9f07f1d11521",
+      "previewContentType": "image/jpeg"
+    },
+    {
+      "sequence": 71,
+      "id": "2026-11-29-midjourney-71-fuchsia-flower-bloom",
+      "title": "Midjourney 71 — Fuchsia Flower Bloom",
+      "created": "2026-11-29",
+      "previewUrl": "https://woongs2021.github.io/Hermes-project-webapp/assets/dna-archive/midjourney/2026-11-29/71_fuchsia_flower_bloom_manual_midjourney.jpg",
+      "downloadUrl": null,
+      "width": 1024,
+      "height": 1024,
+      "assetHash": "26b4fdb8414c80a5fd6ea73c619bce00f1ed25550937715770fdef36367f7487",
       "previewContentType": "image/jpeg"
     }
   ]
